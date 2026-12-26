@@ -20,7 +20,7 @@ Trained as an electrician and automation technician, then in industrial computer
 <!-- PROJECTS_START -->
 | Project | Description | Stack |
 |---------|-------------|-------|
-| **[ARMIN Robotics](https://emzelim.com/en/armin/)** | Software development, infrastructure, networking, team management. 7 years building everything: robotic control, intranet, VPN fleet, CI/CD. | Python, Django, Vue.js, MQTT, Proxmox, OpenVPN |
+| **[ARMIN Robotics](https://emzelim.com/en/armin/)** | Software development, infrastructure, networking, team management. 7 years building everything: robotic control, intranet, remote maintenance of the robot fleet, CI/CD. | Python, Django, Vue.js, MQTT, Proxmox, OpenVPN |
 | **[Market Watch](https://emzelim.com/en/market-watch/)** | Market watch and competitive intelligence tool for a client. 5000+ listings, automated sync, delivered in 1 month. | FastAPI, SQLAlchemy, Vue.js, Docker, Redis |
 | **[Carbon Car Center](https://emzelim.com/en/carbon/)** | Showroom website and vehicle stock for a car dealership in Mons. AutoScout24 sync, full back office, bilingual FR/NL. Live at carboncarcenter.com. | Astro, Vue.js, TypeScript, Hono, PostgreSQL, Docker |
 | **[Automated purchase bot](https://emzelim.com/en/automation-bot/)** | Python bot triggering automated purchases upon receiving a Telegram drop signal. Reacts within seconds, no manual intervention. | Python, Selenium, Telegram, Telethon |
