@@ -1,18 +1,19 @@
-# Mesut Selim, Software Engineer & Dev Team Lead
+# Mesut Selim, Automation & Full-Stack Software Engineer
 
-Software Engineer & Dev Team Lead with 7+ years of experience in web development, industrial software, and DevOps. Based in Belgium.
+7+ years building industrial software: robot control, operator interfaces, machine data and deployments. Based in the Charleroi area, Belgium, and open to a new position.
 
 ## About
 
-Self-taught developer with 7+ years at Armin Robotics as Development Team Lead. My expertise ranges from Python backends to CI/CD pipelines, Vue.js interfaces to VPN networks. I manage full infrastructure: Proxmox virtualization, GitHub Actions, S3 storage, and a VPN fleet for secure remote maintenance.
+Trained as an electrician and automation technician, then in industrial computer science. At ARMIN Robotics (2019–2026), I started as a robot integrator and developer, then became lead developer of a team of 6. I worked on robot and AMR control software in Python, Vue.js operator interfaces, 2D/3D vision, monitoring and CI/CD. I'm now also studying for a Master's in Computer Science at UMONS.
 
 ## Tech Stack
 
+**Automation:** TIA Portal · OPC UA · Modbus · Profinet · MQTT  
 **Backend:** Python · FastAPI · Django · SQLAlchemy · SQLModel  
-**Frontend:** Vue.js · React · TypeScript  
-**DevOps:** Docker · GitHub Actions · Linux · Nginx · Proxmox  
-**Networking:** VPN (Tinc, OpenVPN) · MQTT · Modbus · Profinet  
-**Storage:** PostgreSQL · Redis · S3  
+**Frontend:** Vue.js · TypeScript  
+**Vision:** OpenCV  
+**DevOps:** Docker · GitHub Actions · Linux · Nginx · Proxmox · OpenVPN  
+**Data & monitoring:** PostgreSQL · Redis · InfluxDB · Grafana · S3  
 
 ## Notable Projects
 
