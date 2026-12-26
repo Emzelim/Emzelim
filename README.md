@@ -19,8 +19,9 @@ Self-taught developer with 7+ years at Armin Robotics as Development Team Lead. 
 <!-- PROJECTS_START -->
 | Project | Description | Stack |
 |---------|-------------|-------|
-| **[Armin Robotics](https://emzelim.com/en/armin/)** | Software development, infrastructure, networking, team management. 7 years building everything: robotic control, intranet, VPN fleet, CI/CD. | Python, Django, Vue.js, MQTT, Proxmox, OpenVPN |
-| **[Auction Tracker](https://emzelim.com/en/auction/)** | Tracking and competitive intelligence tool for a client. 5000+ lots, automated sync, delivered in 1 month. | FastAPI, SQLAlchemy, React, Docker, Redis |
+| **[ARMIN Robotics](https://emzelim.com/en/armin/)** | Software development, infrastructure, networking, team management. 7 years building everything: robotic control, intranet, VPN fleet, CI/CD. | Python, Django, Vue.js, MQTT, Proxmox, OpenVPN |
+| **[Market Watch](https://emzelim.com/en/market-watch/)** | Market watch and competitive intelligence tool for a client. 5000+ listings, automated sync, delivered in 1 month. | FastAPI, SQLAlchemy, Vue.js, Docker, Redis |
+| **[Carbon Car Center](https://emzelim.com/en/carbon/)** | Showroom website and vehicle stock for a car dealership in Mons. AutoScout24 sync, full back office, bilingual FR/NL. Live at carboncarcenter.com. | Astro, Vue.js, TypeScript, Hono, PostgreSQL, Docker |
 | **[Automated purchase bot](https://emzelim.com/en/automation-bot/)** | Python bot triggering automated purchases upon receiving a Telegram drop signal. Reacts within seconds, no manual intervention. | Python, Selenium, Telegram, Telethon |
 | **[sqlmodel-cache](https://emzelim.com/en/sqlmodel-cache/)** | Open source Redis caching for SQLModel. Transparent session.get() caching with per-model TTL. Published on PyPI. | Python, Redis, SQLModel, PyPI |
 <!-- PROJECTS_END -->
